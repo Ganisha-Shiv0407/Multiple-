@@ -1,0 +1,9 @@
+# Define variables
+num1 = 5
+num2 = 3
+
+# Multiply the numbers
+product = num1 * num2
+
+# Display the output
+print("The product is:", product)
